@@ -1,0 +1,25 @@
+{
+  "name": "tavern-bar",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/plugin.ts --bundle --platform=node --target=node24 --format=esm --banner:js=\"import { createRequire } from 'module'; const require = createRequire(import.meta.url);\" --outfile=com.rucan69.tavernbar.sdPlugin/bin/plugin.js",
+    "test": "vitest run",
+    "validate": "streamdeck validate com.rucan69.tavernbar.sdPlugin",
+    "pack": "streamdeck pack com.rucan69.tavernbar.sdPlugin"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^3.0.9"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.10.8",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "license": "MIT",
+  "author": "Rucan69",
+  "description": "Fantasy themes for the Infobar of Stream Deck Neo"
+}

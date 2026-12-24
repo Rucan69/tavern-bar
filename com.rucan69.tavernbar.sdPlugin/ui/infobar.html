@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tavern Bar</title>
+<style>
+body { margin: 0; padding: 8px 12px 16px; background: #2d2d2d; color: #d8d8d8; font: 12px/1.4 "Segoe UI", system-ui, Arial, sans-serif; }
+h2 { font-size: 12px; margin: 14px 0 6px; color: #fff; }
+h2:first-child { margin-top: 2px; }
+label { display: grid; grid-template-columns: 95px 1fr; gap: 8px; align-items: center; margin: 6px 0; }
+input, select { box-sizing: border-box; width: 100%; height: 28px; padding: 0 8px; background: #3d3d3d; color: #fff; border: 1px solid #5a5a5a; border-radius: 3px; font: inherit; }
+input:focus-visible, select:focus-visible { outline: 2px solid #7a9cff; outline-offset: 0; }
+p { margin: 4px 0 0 103px; color: #b0b0b0; font-size: 11px; }
+</style>
+</head>
+<body>
+<h2 data-t="thisPage"></h2>
+<label><span data-t="page"></span><select id="page" data-scope="page"></select></label>
+<label><span data-t="pages"></span><select id="pages" data-scope="page"></select></label>
+<label><span data-t="name"></span><input id="name" data-scope="page" type="text" maxlength="40"></label>
+<p data-t="nameHint"></p>
+<label><span data-t="color"></span><select id="color" data-scope="page"></select></label>
+<h2 data-t="allPages"></h2>
+<label><span data-t="theme"></span><select id="theme" data-scope="shared"></select></label>
+<label><span data-t="hours"></span><select id="hours" data-scope="shared"></select></label>
+<label><span data-t="language"></span><select id="language" data-scope="shared"></select></label>
+<label><span data-t="snow"></span><select id="snow" data-scope="shared"></select></label>
+<p data-t="snowHint"></p>
+<script src="infobar.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "Tavern Bar",
+	"Version": "1.1.0.0",
+	"Author": "Rucan69",
+	"Description": "Six heroic fantasy themes for the Infobar of Stream Deck Neo: tavern, elven forest, dwarven forge, war camp, royal citadel and frozen crypt. Clock (12 or 24-hour), page name, page markers, and a dial that follows the time of day.",
+	"Category": "Tavern Bar",
+	"CategoryIcon": "imgs/plugin/category",
+	"CodePath": "bin/plugin.js",
+	"Icon": "imgs/plugin/icon",
+	"UUID": "com.rucan69.tavernbar",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.6"
+	},
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		},
+		{
+			"Platform": "mac",
+			"MinimumVersion": "13"
+		}
+	],
+	"Nodejs": {
+		"Version": "24"
+	},
+	"Actions": [
+		{
+			"Name": "Themed Infobar",
+			"UUID": "com.rucan69.tavernbar.infobar",
+			"Icon": "imgs/action/icon",
+			"Tooltip": "Shows the time, the page name and the page markers on the Infobar.",
+			"PropertyInspectorPath": "ui/infobar.html",
+			"Controllers": [
+				"Neo"
+			],
+			"States": [
+				{
+					"Image": "imgs/action/key"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"Name": "Tavern Bar",
+	"Description": "Sechs Fantasy-Themen für die Infobar des Stream Deck Neo: Taverne, Elfenwald, Zwergenschmiede, Kriegslager, Königsburg und Eisgruft. Uhrzeit (12 oder 24 Stunden), Seitenname, Seitenmarken und eine Anzeige, die der Tageszeit folgt.",
+	"com.rucan69.tavernbar.infobar": {
+		"Name": "Infobar mit Thema",
+		"Tooltip": "Zeigt Uhrzeit, Seitennamen und Seitenmarken auf der Infobar an."
+	}
+}

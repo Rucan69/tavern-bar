@@ -1,0 +1,8 @@
+{
+	"Name": "Tavern Bar",
+	"Description": "Seis temas de fantasía heroica para la Infobar de Stream Deck Neo: taberna, bosque élfico, forja enana, campamento de guerra, ciudadela real y cripta helada. Hora (12 o 24 h), nombre de la página, indicadores de página y una esfera que sigue el momento del día.",
+	"com.rucan69.tavernbar.infobar": {
+		"Name": "Infobar temática",
+		"Tooltip": "Muestra la hora, el nombre de la página y los indicadores de página en la Infobar."
+	}
+}
