@@ -1,6 +1,6 @@
 # Tavern Bar
 
-Fantasy themes for the Infobar of the Stream Deck Neo. Free and open source.
+Wow theme for the Infobar of the Stream Deck Neo. Free and open source.
 
 *[Version française plus bas](#en-français)*
 
